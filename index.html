@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tran Gia Nghi – Personal Webpage</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&display=swap');
+
+      :root {
+        --bg: #f6f1eb;
+        --panel: #f0e6dc;
+        --accent: #d4c2b0;
+        --accent-hover: #bfa58f;
+        --text: #222;
+        --heading: #433f38;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        font-family: "Noto Sans", sans-serif;
+        margin: 0;
+        background-color: var(--bg);
+        color: var(--text);
+        line-height: 1.75;
+      }
+
+      /* PART 1: PERSONAL WEBSITE*/
+
+      /* Hero section */
+      header {
+        text-align: center;
+        padding: 50px 20px 0 20px;
+        background: linear-gradient(180deg, var(--panel) 0%, var(--bg) 100%);
+      }
+
+      .hero-img {
+        width: 320px;
+        height: 320px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 5px solid var(--accent);
+        display: block;
+        margin: 0 auto 25px auto;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+
+      header h1 {
+        font-size: 2.2em;
+        margin: 10px 0 5px 0;
+        color: var(--heading);
+      }
+
+      header p {
+        font-size: 1.1em;
+        margin: 0;
+        color: #444;
+      }
+
+      /* Email panel */
+      .email-panel {
+        background-color: var(--accent);
+        color: #fff;
+        text-align: center;
+        padding: 12px 20px;
+        margin-top: 30px;
+        font-size: 1.05em;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+      }
+
+      .email-panel a { color:#fff; text-decoration:none; font-weight:700; }
+      .email-panel a:hover { text-decoration: underline; }
+
+      /* Section layout */
+      section {
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 0 20px 40px 20px;
+        border-bottom: 1px solid #e0d7cd;
+      }
+
+      .panel {
+        background: var(--panel);
+        padding: 18px;
+        border-radius: 10px;
+      }
+
+      h2 {
+        color: var(--heading);
+        display: inline-block;
+        border-bottom: 3px solid var(--accent);
+        padding-bottom: 4px;
+      }
+
+      h3 { color: var(--heading); margin-top: 25px; }
+
+      /* Project cards */
+      .project-card {
+        background: #fffdfb;
+        border-left: 5px solid var(--accent);
+        border-radius: 8px;
+        padding: 16px 20px;
+        margin: 20px 0;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        transition: transform 0.2s ease, box-shadow 0.3s ease;
+      }
+
+      .project-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+      }
+
+      .project-card h4 {
+        color: var(--heading);
+        margin: 0 0 8px;
+        font-weight: 600;
+      }
+
+      .project-card p {
+        margin: 0;
+        color: #333;
+      }
+
+      /* Button design */
+      .btn {
+        margin-top: 10px;
+        padding: 10px 16px;
+        background-color: var(--accent);
+        border: none;
+        cursor: pointer;
+        border-radius: 6px;
+        transition: all 0.3s ease;
+      }
+
+      .btn:hover {
+        background-color: var(--accent-hover);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+      }
+
+      /* PART 2: NOTEBOOK FUNCTION */
+
+      .connect {
+        background: #fffdfb;
+        border-radius: 12px;
+        padding: 20px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+      }
+
+      .connect .lead {
+        background: var(--panel);
+        border-left: 5px solid var(--accent);
+        border-radius: 8px;
+        padding: 12px 16px;
+        margin-bottom: 14px;
+        color: #3b3731;
+      }
+
+      .connect textarea {
+        width: 100%;
+        min-height: 110px;
+        padding: 10px;
+        border: 1px solid #d9cfc4;
+        border-radius: 8px;
+        background: #fff;
+        resize: vertical;
+      }
+
+      .hint {
+        font-size: 0.93em;
+        color: #555;
+        margin-top: 8px;
+      }
+
+      .notes-wrap {
+        margin-top: 16px;
+        background: #faf6f2;
+        border: 1px solid #eadfd6;
+        border-radius: 8px;
+        padding: 12px;
+      }
+
+      .note-item {
+        background: #ffffff;
+        border: 1px solid #e9ddd1;
+        border-radius: 6px;
+        padding: 10px 12px;
+        margin: 10px 0;
+      }
+
+      /* Footer */
+      footer {
+        text-align: center;
+        font-size: 0.9em;
+        padding: 20px;
+        color: #777;
+      }
+
+      /* Mobile view */
+      @media (max-width: 600px) {
+        .hero-img { width: 240px; height: 240px; }
+        .email-panel { font-size: 0.95em; padding: 10px; }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- PART 1: PERSONAL WEBSITE -->
+    <header>
+      <img
+        src="https://uploads.onecompiler.io/43w3sjsey/443k2pgtz/Nghi%20Headshot.jpeg"
+        alt="Tran Gia Nghi"
+        class="hero-img"
+      />
+      <h1>Tran Gia Nghi</h1>
+      <p>Psychology student passionate about people, growth, and creating thriving workplace cultures.</p>
+      <div class="email-panel">
+     <a href="mailto:trangianghi2004@gmail.com">trangianghi2004@gmail.com</a>
+      </div>
+    </header>
+
+    <!-- About Me section -->
+    <section class="panel">
+      <h2>About Me</h2>
+      <p>I’m majoring in <strong>Psychology</strong> at Fulbright University Vietnam, where I explore how people think, grow, and thrive, both as individuals and within group settings. I’ve always loved connecting with others and helping them on the journey of reaching their full potential, especially in workplaces where collaboration and growth truly matter.</p>
+      <p>Over time, I’ve developed a strong interest in <strong>project management</strong>, which is the kind that brings people, ideas, and systems together to make things happen. I enjoy leading and organizing projects that empower teams, improve employee experiences, and help people do their best work in a supportive environment.</p>
+      <p>That mix of psychology and hands-on coordination naturally led me toward a potential career in Human Resources, where I get to combine my understanding of people with the practical side of making organizations run better.</p>
+    </section>
+
+    <!-- Experience section -->
+    <section>
+      <h2>Experience with DKSH</h2>
+      <p><strong>Talent Acquisition &amp; Employer Branding</strong><br>
+      I took on a dynamic role that blended HR and marketing. I partnered with internal stakeholders and external partners to both recruit great people and strengthen the brand from the inside by helping teams work better and show their best.</p>
+
+      <h3>In-house Initiatives</h3>
+
+      <div class="project-card">
+        <h4>Recruitment Excellence for Hiring Managers</h4>
+        <p>Co-coordinated a series of practical workshops. Worked with cross-functional stakeholders to tailor content to each team and handled event logistics end-to-end, contributing to multiple successful sessions across Healthcare, FMCG, and Central Services.</p>
+      </div>
+
+      <div class="project-card">
+        <h4>SAP Excellence Project</h4>
+        <p>Supported a set of mini-workshops to help managers get comfortable with SAP processes for compliance and smoother digital workflows. Coordinated sessions, managed logistics, and created internal promo materials to drive adoption.</p>
+      </div>
+
+      <div class="project-card">
+        <h4>DKSH Internship Program</h4>
+        <p>Helped run a high-volume, year-round program. Conducted initial phone screenings, scheduled interviews, aligned with hiring managers on role fit, and supported onboarding. Also sourced speakers, pitched topics for bi-weekly intern learning sessions, and managed paperwork and feedback.</p>
+      </div>
+
+      <h3>External-Facing Activities</h3>
+
+      <div class="project-card">
+        <h4>RMIT Career Fair</h4>
+        <p>Set up DKSH’s booth presence, proposed engaging activities, handled logistics and procurement, and coordinated with the marketing & communications team on social content. Also hosted the booth to connect directly with students.</p>
+      </div>
+
+      <div class="project-card">
+        <h4>Field Trips (Office to Field)</h4>
+        <p>Organized day-in-the-field experiences with business partners so FMCG office employees could observe GT and MT sales. The pilot helped bridge the office–field gap and was later extended to other units, including Healthcare.</p>
+      </div>
+
+      <div style="text-align:center; margin-top:30px;">
+        <img 
+          src="https://uploads.onecompiler.io/43w3sjsey/443k2pgtz/dkshintership.JPG"
+          alt="DKSH Internship Program Event"
+          style="width:85%; max-width:700px; border-radius:10px; box-shadow:0 2px 10px rgba(0,0,0,0.15);"
+        >
+        <p style="font-size:0.95em; color:#555; margin-top:8px;">
+          Team photo from a DKSH Internship Program workshop, one of the projects I helped coordinate.
+        </p>
+      </div>
+    </section>
+
+    <!-- PART 2: NOTEBOOK FUNCTION -->
+    <section>
+      <h2>Connect with Me</h2>
+
+      <div class="connect">
+        <div class="lead">
+          <strong>Say hello!</strong> Type your note below and click “Add Note.”
+        </div>
+
+        <textarea id="noteInput" placeholder="Write your note here..."></textarea>
+        <button class="btn" onclick="addNote()">Add Note</button>
+
+        <p class="hint">
+          Notes will appear below and will not be saved after reloading the page.
+        </p>
+
+        <div class="notes-wrap" id="noteList" aria-live="polite">
+          <!-- notes appear here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      &copy; 2025 Tran Gia Nghi | Personal Website Project for CS104
+    </footer>
+
+    <!-- JavaScript notebook -->
+    <script>
+      function addNote() {
+        const input = document.getElementById("noteInput");
+        const text = input.value.trim();
+
+        // prevent adding empty note
+        if (text === "") {
+          alert("Please type in your note!");
+          return;
+        }
+
+        // create new note element
+        const wrap = document.getElementById("noteList");
+        const item = document.createElement("div");
+        item.className = "note-item";
+        item.innerText = text;
+        wrap.appendChild(item);
+
+        // clear textarea
+        input.value = "";
+        input.focus();
+
+
+      }
+    </script>
+  </body>
+</html>
